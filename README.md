@@ -1,6 +1,6 @@
 ## **Programación II - 2025**
 
-Este repositorio contiene el desarrollo de los trabajos prácticos y parciales correspondientes a la cátedra Programación II a cargo del profesor Ariel Enferrel de la Tecnicatura Superior en Programación de la Universidad Tecnológica Nacional, Facultad Regional Mendoza.
+Este repositorio contiene el desarrollo de los trabajos prácticos y parciales correspondientes a la cátedra Programación II a cargo del profesor **Ariel Enferrel** de la Tecnicatura Superior en Programación de la Universidad Tecnológica Nacional, Facultad Regional Mendoza.
 
 El enfoque se desplazó desde la programación estructurada hacia el paradigma de Orientación a Objetos (POO), el modelado de sistemas con UML y el uso de Genéricos.
 
